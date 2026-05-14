@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system,Segoe UI,Roboto,sans-serif; background:#f6f7fb; color:#1a1d29; }
+.app { display:flex; flex-direction:column; min-height:100vh; }
+.header { position:sticky; top:0; background:#fff; border-bottom:1px solid #e5e7eb;
+  display:flex; justify-content:space-between; align-items:center; padding:14px 24px; z-index:10; }
+.logo { font-weight:700; text-decoration:none; color:#1a1d29; font-size:18px; }
+.header nav a { margin-left:16px; text-decoration:none; color:#555; padding:6px 10px; border-radius:6px; }
+.header nav a.active, .header nav a:hover { background:#eef0f6; color:#1a1d29; }
+.main { flex:1; max-width:1100px; width:100%; margin:0 auto; padding:24px; }
+.footer { text-align:center; padding:18px; color:#666; border-top:1px solid #e5e7eb; background:#fff; }
+.hero { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:40px 0; }
+.hero img { width:100%; border-radius:16px; }
+.hero h1 { font-size:42px; margin:0 0 12px; }
+.hero p { color:#555; font-size:18px; }
+.btn { background:#fff; border:1px solid #d1d5db; padding:9px 16px; border-radius:8px; cursor:pointer;
+  font-weight:500; transition:all .15s; text-decoration:none; color:#1a1d29; display:inline-block; }
+.btn:hover { background:#f3f4f6; }
+.btn.primary { background:#2563eb; color:#fff; border-color:#2563eb; }
+.btn.primary:hover { background:#1d4ed8; }
+.btn.danger { background:#dc2626; color:#fff; border-color:#dc2626; }
+.card { background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:18px;
+  box-shadow:0 1px 2px rgba(0,0,0,.04); }
+.form input, .form textarea { width:100%; padding:9px 12px; margin-top:6px; margin-bottom:12px;
+  border:1px solid #d1d5db; border-radius:8px; font-size:14px; font-family:inherit; }
+.form h3 { margin-top:0; }
+.row { display:flex; gap:8px; }
+.layout { display:grid; grid-template-columns:380px 1fr; gap:24px; }
+.search { width:100%; padding:10px 12px; border:1px solid #d1d5db; border-radius:8px; margin-bottom:14px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
+.product h4 { margin:0 0 6px; }
+.product p { color:#555; font-size:14px; margin:0 0 12px; min-height:42px; }
+.empty { text-align:center; color:#666; padding:40px; }
+@media (max-width:768px) {
+  .hero, .layout { grid-template-columns:1fr; }
+  .hero h1 { font-size:32px; }
+}
