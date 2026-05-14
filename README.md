@@ -58,3 +58,4 @@ The client proxies `/api` calls to `http://localhost:5000` automatically.
 - Frontend: `cd client && npm start`
 - Frontend build: `cd client && npm run build`
 # shop
+# shop
