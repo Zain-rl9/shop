@@ -57,3 +57,4 @@ The client proxies `/api` calls to `http://localhost:5000` automatically.
 - Backend prod: `cd server && npm start`
 - Frontend: `cd client && npm start`
 - Frontend build: `cd client && npm run build`
+# shop
